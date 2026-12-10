@@ -20,6 +20,7 @@ const RULES: string[] = [
   "One tier only. You earn on your own referrals. You never earn on people you sign up, and signing people up earns nothing. There is no second level, and there never will be.",
   "Commission is paid only on completed sales that are not refunded, after the 30-day vesting window. Vested commissions are sent on the 1st of the following month, by Cash App, to the $cashtag you gave at sign-up, and Cash App payments normally arrive the same day they are sent. There is nothing to claim and no withdrawal to request: payouts are pushed, never pulled.",
   "You must have a Cash App $cashtag on record to be paid. If a payout comes due and we have no $cashtag for you, we will notify you, and you have until the next monthly payout run to provide it. If it is still not provided by then, the amount is forfeited.",
+  "US only, for now. The program is open to people in the United States, because payouts are made by Cash App, and Cash App works only in the US. If that ever changes, this page will say so.",
   "Joining is free, and it always will be. There is nothing to buy, no kit, no fee, no inventory.",
   "No earnings claims. PowerTies shows the math and never promises an amount. What you earn depends on what people you send actually buy.",
   'When you share your link, say the disclosure line: "I earn 10% if you buy through my link."',
@@ -36,6 +37,10 @@ const FAQ: Array<[string, string]> = [
   [
     "How do I collect my money?",
     "You don't. There is no claim and no withdrawal to request. It arrives in your Cash App on the 1st, sent to the $cashtag on record.",
+  ],
+  [
+    "Can I join from outside the US?",
+    "Not yet. Payouts run through Cash App, which works only in the United States, so the program is US-only for now. If we add a way to pay outside the US, this page will say so.",
   ],
   [
     "What if someone refunds?",
